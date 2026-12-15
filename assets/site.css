@@ -253,6 +253,49 @@ a { color: var(--wage); }
 
 .example p { margin: 0 0 0.7rem; }
 
+.care {
+  margin: 1rem 0 0.85rem;
+  padding: 0.15rem 0.95rem 0.35rem;
+  background: #f8efd4;
+  border-top: 6px solid #c4922a;
+}
+
+.care > h3,
+.wave h3,
+.plumber-ex h2 {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 560;
+  font-size: 1.45rem;
+  margin: 0.75rem 0 0.45rem;
+}
+
+.care > p { margin: 0 0 0.7rem; }
+
+.care .chain { margin-top: 0.35rem; }
+
+.care .chain .step { background: #fffaf0; }
+
+.wave {
+  margin: 1rem 0 0;
+  padding: 0.2rem 0.95rem 0.35rem;
+  background: var(--paper-2);
+  border-top: 6px solid var(--ink);
+}
+
+.wave p { margin: 0 0 0.7rem; }
+
+.plumber-ex {
+  max-width: 46rem;
+  margin: 1.5rem 0 0;
+  padding: 0.15rem 0.95rem 0.35rem;
+  background: #e5f2f0;
+  border-top: 6px solid #1d4e57;
+}
+
+.plumber-ex .gloss { margin-top: 0; max-width: none; }
+
+.plumber-ex p:last-child { margin: 0 0 0.85rem; }
+
 .chain {
   display: grid;
   gap: 0.55rem;
