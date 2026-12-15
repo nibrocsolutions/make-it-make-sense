@@ -28,7 +28,7 @@
     times.textContent = (h / plumber).toFixed(1) + "×";
     ofPce.textContent = ((100 * h) / pce).toFixed(1) + "%";
     ofRec.textContent = ((100 * h) / receipts).toFixed(1) + "%";
-    input.setAttribute("aria-valuetext", share.toFixed(1) + " percent of wages and salaries");
+    input.setAttribute("aria-valuetext", share.toFixed(1) + " percent of paychecks");
     if (noteText) note.textContent = noteText;
   }
 
@@ -38,7 +38,7 @@
     });
     render(
       Number(input.value),
-      "This share is a yardstick you set. It holds the rest of the economy fixed, so you can see the size of the hole before new jobs, lower prices, or new transfers fill any of it."
+      "You set this share. The rest of the economy is held still, so you can see the size of the hole before new jobs, lower prices, or new benefits fill any of it."
     );
   });
 

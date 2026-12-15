@@ -1,10 +1,10 @@
 # Make It Make Sense
 
-A small series, published as a static site. Each issue takes a sentence people repeat and checks it against the public accounts.
+A small series, published as a static site. Each issue takes a sentence people repeat and checks it against the public numbers.
 
-**Issue 01 — [The Plumber Problem](01/).** The trades are hard to automate. Their customers are paychecks. The page follows U.S. personal income, household spending, the spread of AI-exposure estimates, and who owns corporate equity.
+**Issue 01 — [The Plumber Problem](01/).** People say the “trades” — plumbers, electricians, mechanics, and other hands-on jobs — are hard for AI to replace. Their customers are paychecks. The page follows household income, spending, what the AI studies actually counted, and who owns the companies.
 
-Open `index.html` in a browser, or serve this folder locally. Charts are HTML and CSS. The wage-bill slider uses `assets/essay.js`.
+Open `index.html` in a browser, or serve this folder locally. Charts are HTML and CSS. The paycheck slider uses `assets/essay.js`.
 
 ## GitHub Pages
 

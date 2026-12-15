@@ -179,6 +179,39 @@ a { color: var(--wage); }
   margin: 0.4rem 0 0;
 }
 
+.gloss {
+  max-width: 40rem;
+  margin: 0.9rem 0 0;
+  padding: 0.75rem 0.95rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--ink);
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
+
+.short {
+  max-width: 42rem;
+  margin: 1.6rem 0 0;
+  padding: 1rem 1.1rem 0.4rem;
+  background: var(--paper-2);
+  border: 1px solid var(--ink);
+}
+
+.short h2 {
+  font-size: 1.45rem;
+  margin: 0 0 0.6rem;
+}
+
+.short ol {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.short li {
+  margin: 0 0 0.65rem;
+  padding-left: 0.2rem;
+}
+
 .toc {
   display: flex;
   flex-wrap: wrap;
