@@ -296,6 +296,18 @@ a { color: var(--wage); }
 
 .plumber-ex p:last-child { margin: 0 0 0.85rem; }
 
+.close {
+  max-width: 40rem;
+  margin: 1.2rem 0 0;
+  padding: 1rem 1.15rem;
+  background: #e5f2f0;
+  border-top: 6px solid #1d4e57;
+  font-family: Fraunces, Georgia, serif;
+  font-size: clamp(1.35rem, 2.4vw, 1.7rem);
+  font-weight: 560;
+  line-height: 1.35;
+}
+
 .chain {
   display: grid;
   gap: 0.55rem;
