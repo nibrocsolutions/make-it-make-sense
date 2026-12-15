@@ -17,6 +17,7 @@
     <a class="wordmark" href="../">Make It Make Sense</a>
     <p class="mast-meta">Issue 01 · 15 December 2026</p>
   </header>
+  <div class="stripe" aria-hidden="true"></div>
 
   <main class="page">
     <header class="issue">
@@ -44,7 +45,7 @@
       <a href="#spends">04 Who spends</a>
       <a href="#studies">05 What the studies actually counted</a>
       <a href="#exposure">06 Which jobs look safe</a>
-      <a href="#yardstick">07 How big is the missing money</a>
+      <a href="#yardstick">07 How big, and when</a>
       <a href="#leak">08 Who already gets the gains</a>
       <a href="#absorber">09 Last time, people changed jobs</a>
       <a href="#doors">10 Three ways this could still be ok</a>
@@ -211,7 +212,7 @@
         <article class="specimen">
           <span class="spec-src">Goldman Sachs · Briggs and Kodnani · March 2023</span>
           <span class="spec-num">25% of tasks, 7% of jobs</span>
-          <p>About a quarter of today’s work tasks could be automated. In their main case, about 7 percent of jobs sit in occupations where software could do half or more of the work, so those jobs are the ones they treat as likely to be replaced. About 63 percent of jobs are more likely to get help from the software than to be replaced. About 30 percent are barely touched. “Exposed” means software could do the task. Their own range for how much work that covers runs from 15 to 35 percent.</p>
+          <p>About a quarter of today’s work tasks could be automated. In their main case, about 7 percent of jobs sit in occupations where software could do half or more of the work, so those jobs are the ones they treat as likely to be replaced. About 63 percent of jobs are more likely to get help from the software than to be replaced. About 30 percent are barely touched. They picture that 7 percent being displaced over about 10 years, starting once roughly half of businesses are using the software, and they assume most of those people find another job. “Exposed” means software could do the task. Their own range for how much work that covers runs from 15 to 35 percent.</p>
         </article>
         <article class="specimen">
           <span class="spec-src">IMF · Cazzaniga and coauthors · January 2024</span>
@@ -280,7 +281,7 @@
     </section>
 
     <section id="yardstick">
-      <h2><span class="sn">07</span>How big is the missing money</h2>
+      <h2><span class="sn">07</span>How big, and when</h2>
       <div class="prose">
         <p>None of the studies says the paychecks vanish on a Tuesday. The math below asks a simpler question. If that share of paychecks disappeared and nothing replaced it, how big is the hole? New jobs, lower prices, and new benefits could fill some of it. Those come next. They are not already in the number.</p>
       </div>
@@ -315,7 +316,7 @@
         </article>
         <article class="ycard">
           <h3>7% · Goldman’s “likely replaced” jobs</h3>
-          <p>$908 billion. 31.6 times the plumber payroll. 4.4 percent of household spending. 16.8 percent of a year of federal taxes. This puts a share of jobs onto the average paycheck. The exposed jobs pay more than average, so the missing money is probably bigger than 7 percent.</p>
+          <p>$908 billion a year, once the whole 7 percent has arrived. 31.6 times the plumber payroll. 4.4 percent of household spending. 16.8 percent of a year of federal taxes. Goldman spreads this over about 10 years. It is not 7 percent a year. The exposed jobs pay more than average, so the missing money is probably bigger than 7 percent if the paychecks are not replaced.</p>
         </article>
         <article class="ycard hot">
           <h3>25% · Goldman’s task exposure</h3>
@@ -336,7 +337,7 @@
         <input id="share" type="range" min="0" max="35" step="0.1" value="7" aria-describedby="yard-note">
         <div class="presets">
           <button type="button" data-set="4.6" data-note="Acemoglu’s share of tasks that software could do and that would be worth automating. The dollars are the hole if that share left the paychecks. His paper’s own result is a productivity gain of about 0.7 percent over ten years.">4.6% tasks</button>
-          <button type="button" data-set="7" aria-pressed="true" data-note="Goldman’s share of U.S. jobs in occupations they treat as likely to be replaced. The same note says about 63 percent of jobs are more likely to get help from the software. These dollars put 7 percent on the average paycheck.">7% jobs</button>
+          <button type="button" data-set="7" aria-pressed="true" data-note="Goldman’s share of U.S. jobs they treat as likely to be replaced, over about a 10-year adoption window, not 7 percent a year. They also expect most of those people to find other work. These dollars turn that off and put 7 percent on the average paycheck.">7% jobs</button>
           <button type="button" data-set="25" data-note="Goldman’s share of U.S. work tasks that could be automated. A task automated inside a job that still exists is a productivity gain. The pay may stay, shrink, or move to the owner.">25% tasks</button>
           <button type="button" data-set="33" data-note="The IMF’s share of jobs in rich countries that are highly exposed and mostly compete with the worker. A label, applied here to U.S. paychecks so the dollars have a size.">33% exposed</button>
         </div>
@@ -346,9 +347,31 @@
           <p class="readout"><span>Of household spending</span><strong data-of-pce>4.4%</strong></p>
           <p class="readout"><span>Of federal taxes</span><strong data-of-receipts>16.8%</strong></p>
         </div>
-        <p class="note" id="yard-note" data-note>Goldman’s share of U.S. jobs in occupations they treat as likely to be replaced. The same note says about 63 percent of jobs are more likely to get help from the software. These dollars put 7 percent on the average paycheck.</p>
+        <p class="note" id="yard-note" data-note>Goldman’s share of U.S. jobs they treat as likely to be replaced, over about a 10-year adoption window, not 7 percent a year. They also expect most of those people to find other work. These dollars turn that off and put 7 percent on the average paycheck.</p>
       </div>
       <p class="src">The slider stops at 35 percent, the top of Goldman’s scenario range, the case in which AI and robotics together automate physical work. Federal receipts are fiscal year 2026, $5.40 trillion, FRED series FYFR. Consumer spending is the 2025 average of personal consumption expenditures, $20.87 trillion. The plumber multiple uses the $28.7 billion median payroll on the invoice.</p>
+
+      <div class="callout">
+        <h3>The 7% is a ten-year bucket, not a yearly rate</h3>
+        <p>Goldman Sachs did not say 7 percent of jobs disappear this year, or every year. In their March 2023 baseline, 7 percent of current U.S. jobs are the ones they treat as likely to be replaced. They picture that happening over a 10-year stretch that starts when about half of businesses are using generative AI. They also assume most of those people find another job, in a slightly less productive one.</p>
+        <p>Spread evenly, 7 percent over 10 years is about 0.7 percentage points of paychecks each year, and then it stops in their model. Seven percent a year would empty the job market. That is not what they wrote.</p>
+      </div>
+
+      <figure>
+        <figcaption>
+          <strong>The annual hole if those paychecks are not replaced</strong>
+          <span class="src">Simple math on the 2025 paycheck total of $12.98 trillion. Teal bars spread Goldman’s 7 percent evenly across the 10-year window in their Exhibit 13. Each year the annual hole grows by about $91 billion. In year 10 it is the $908 billion on the slider. Rust bars keep that same pace going past year 10. Goldman does not project that. Adding the ten teal years together, the pay that never went out is about $5.0 trillion across the decade. This chart turns off their assumption that most people get rehired.</span>
+        </figcaption>
+        <div class="hbar"><span class="hbar-name">Year 5 · inside their window</span><span class="hbar-track"><span class="hbar-fill wage" style="width:16.7%"></span></span><span class="hbar-val">$454 billion</span></div>
+        <div class="hbar"><span class="hbar-name">Year 10 · end of their window</span><span class="hbar-track"><span class="hbar-fill wage" style="width:33.3%"></span></span><span class="hbar-val">$908 billion</span></div>
+        <div class="hbar"><span class="hbar-name">Year 15 · only if the pace kept going</span><span class="hbar-track"><span class="hbar-fill capital" style="width:50%"></span></span><span class="hbar-val">$1.36 trillion</span></div>
+        <div class="hbar"><span class="hbar-name">Year 20 · only if the pace kept going</span><span class="hbar-track"><span class="hbar-fill capital" style="width:66.7%"></span></span><span class="hbar-val">$1.82 trillion</span></div>
+        <div class="hbar"><span class="hbar-name">Year 30 · only if the pace kept going</span><span class="hbar-track"><span class="hbar-fill capital" style="width:100%"></span></span><span class="hbar-val">$2.73 trillion</span></div>
+        <ul class="legend">
+          <li><i class="swatch wage"></i>Inside the 10 years Goldman describes</li>
+          <li><i class="swatch capital"></i>The same pace, continued. They do not forecast this.</li>
+        </ul>
+      </figure>
 
       <div class="prose">
         <p>Cheaper prices are the first answer people reach for, and they do a real thing. Things software can make can get cheaper. Plumbing, childcare, nursing, and teaching do not get cheaper from the same software, because the cost is a person’s time in a place. The economist William Baumol described this decades ago: the jobs that do not get faster come to take more of the money, as long as customers can still afford them. That last part is the whole issue. If the gain is paid to owners, and the owners are the top of the stock chart, the plumber’s price does not fall and the customer’s paycheck does. The visit gets cancelled.</p>
@@ -461,27 +484,51 @@
     <section id="doors">
       <h2><span class="sn">10</span>Three ways this could still be ok</h2>
       <div class="prose">
-        <p>“People and communities will be ok” is a claim about where the money lands. Three things would make it true. Each one has to be big enough. None of the three is in place at the size of the hole.</p>
+        <p>Your doubt is the right one. These three do not work by themselves, and a smaller tax take cannot mail people their old paychecks. The government never collected the whole paycheck. It collected a slice. If the job goes away, the household loses the whole paycheck and the government loses only the slice. The rest stays with the company, as profit.</p>
+      </div>
+
+      <div class="slices">
+        <article class="slice pay">
+          <h3>The household loses $100</h3>
+          <p>Call the paycheck $100, so the pieces are easy to see. In 2025, paychecks were $12.98 trillion and the taxes that fund Social Security and Medicare were $1.98 trillion. That is about 15 cents of each dollar of wages.</p>
+        </article>
+        <article class="slice tax">
+          <h3>The government loses about $15</h3>
+          <p>If paychecks shrink 7 percent and that work tax shrinks in proportion, the missing tax is about $139 billion a year. The missing paychecks are $908 billion. The hole in household pay is about six and a half times the hole in that tax.</p>
+        </article>
+        <article class="slice profit">
+          <h3>The company keeps the $100</h3>
+          <p>The product can still be sold. The company just pays fewer people. To mail the household their $100 back, the government needs $100. It lost $15. The other $85 has to come from the profit, from someone else’s taxes, or from borrowing.</p>
+        </article>
+      </div>
+      <p class="src">The 15 cents is $1.98 trillion of social-insurance contributions divided by $12.98 trillion of wages and salaries, both for 2025. Seven percent of $1.98 trillion is $139 billion. This is proportional arithmetic, not a revenue score. A real tax change would depend on the wage cap, which jobs were cut, and how profits are taxed.</p>
+
+      <div class="prose">
+        <p>So the government cannot “pay the tax money back.” There is less tax money, and it was never the size of the paycheck. The three doors below are the only ways the missing $100 gets back into a household budget. None of them is set up to do it at this size. That is why they look like they would not work.</p>
       </div>
       <div class="doors">
-        <article class="door">
+        <article class="door jobs">
           <h3>1 · New jobs that pay wages</h3>
-          <p class="price">A new place for the workers</p>
-          <p>History used this door. It took a century, and it led into offices, sales, professional work, and care. The first three are the long bars on the AI chart. A new place for the workers would have to be large, soon, and paid as wages rather than as company stock. Care can be that place if the country funds the payroll. Funding it is door 3.</p>
+          <p class="price">Someone still writes a paycheck</p>
+          <p>This is the door history used. It took decades, and the new jobs were offices, sales, professional work, and care. Offices and professional work are the long bars on the AI chart. Goldman’s own baseline assumes most of the displaced 7 percent find another job inside those 10 years, in a slightly less productive one. A new job can still pay a wage. It can also pay less. The plumber’s customer can be employed and still have less to spend.</p>
+          <p>A new batch of jobs works for the town only if the pay is close to the old pay, and soon. Nothing in the current economy is assigned to create those jobs. Care work could take people in, but only if someone funds that payroll. Funding it is door 3.</p>
         </article>
-        <article class="door">
-          <h3>2 · More people own the companies</h3>
+        <article class="door own">
+          <h3>2 · The people who lost the job own the company</h3>
           <p class="price">0.6% today</p>
-          <p>If ordinary households owned the companies the way they currently own their own work, AI profit would show up in ordinary budgets, and the plumber would still have customers. The poorer half of households owns 0.6 percent of company stock and mutual funds. Closing that gap is a project: a public wealth fund, employee shares, a required profit share. Companies, as they work today, pay the chart in section 08.</p>
+          <p>If the laid-off worker owned a real slice of the company that stopped paying them, the profit would show up in their household, and they could still hire a plumber. That is not how a layoff works today. The poorer half of households owns 0.6 percent of company stock and mutual funds. The profit goes to the households in section 08, who already could afford the invoice.</p>
+          <p>Making this real means moving ownership on purpose: employee shares that survive the layoff, or a public fund that owns a slice of the companies and mails a check. The Alaska oil dividend is the American version of that second idea. It is a check from a shared asset. It is not a wage, and nothing like it exists for company profits at the size of $908 billion a year.</p>
         </article>
-        <article class="door">
-          <h3>3 · Benefits, paid for by the profits</h3>
-          <p class="price">$0.9T to $4.3T a year</p>
-          <p>A 7 percent hole in paychecks is $908 billion a year, about one-sixth of federal taxes. A 25 percent hole is $3.24 trillion, about as big as the benefit system that already exists. The money is there only if the tax is moved onto the profits. A tax on paychecks cannot replace the paychecks. Income taxes, $3.34 trillion in 2025, are collected on income that exists.</p>
+        <article class="door tax">
+          <h3>3 · A new tax on the profit, paid out as benefits</h3>
+          <p class="price">$908 billion, not $139 billion</p>
+          <p>This door is not a refund. A refund of the tax that was lost would hand back about $139 billion. The missing paychecks are $908 billion. Closing that gap means a new tax on the profit that replaced the wages, large enough to cover the paycheck, and then a benefit check to the households that lost it.</p>
+          <p>Today’s taxes do not do that. Social Security and Medicare taxes are taxes on work, so they shrink when work shrinks. Income taxes, $3.34 trillion in 2025, are collected on income that exists. Borrowing the $908 billion adds an interest bill that later falls on whoever is still paying tax. Cutting other spending moves the hole onto retirees, patients, or schools. None of those is automatic, and none of them has been passed at this size.</p>
         </article>
       </div>
       <div class="prose">
-        <p>A shorter workweek is a version of door 1: spread the remaining paid work. It still needs the pay per hour, or a public top-up, to keep the bill payable. Cheaper AI goods are real, and they help the people who buy those goods. They do not lower the plumber’s price, the daycare’s price, or the clinic’s price. Communities are ok in the specific case where money finds its way back into ordinary household budgets at about the same size as it leaves. That case is a decision, not a side effect of the software.</p>
+        <p>A shorter workweek is a version of door 1: spread the remaining paid work. It still needs the pay per hour, or a public top-up, to keep the bill payable. Cheaper AI goods help the people who buy those goods. They do not lower the plumber’s price, the daycare’s price, or the clinic’s price.</p>
+        <p>Communities stay ok only if money finds its way back into ordinary household budgets at about the same size as it leaves. The software does not do that. A new wage, a new ownership share, or a new tax on the profit would. None of the three is in place at the size of the hole.</p>
       </div>
     </section>
 
@@ -507,7 +554,7 @@
         <li>Federal receipts, fiscal year ending 30 September 2026, FRED series FYFR, $5,403 billion. Compared with the wage hole as a scale, not as a claim that the budget absorbs it.</li>
         <li>Economic Policy Institute, <a href="https://www.epi.org/chart/productivity-pay-productivity-pay-gap-the-gap-between-productivity-and-a-typical-workers-compensation-has-increased-dramatically-since-1979-productivity-growth-and-hourly-compensation-growth-1/">The gap between productivity and a typical worker’s compensation</a>, data through 2024 Q4. Index levels used here: productivity 216.8 in 1979 Q4 and 409.2 in 2024 Q4; typical compensation 190.7 and 250.7. EPI’s series is built from BLS total-economy productivity, BLS pay for production and nonsupervisory workers, and BEA accounts.</li>
         <li>Valerie A. Personick, “The employment shift to services: where did it come from?”, <a href="https://www.bls.gov/opub/mlr/1984/04/art2full.pdf">Monthly Labor Review, April 1984</a>, Table 1, distribution of employment by major sector, 1850–1982.</li>
-        <li>Jan Hatzius, Joseph Briggs, Devesh Kodnani, and Giovanni Pierdomenico, <a href="https://www.gspublishing.com/content/research/en/reports/2023/03/27/d64e052b-0f6e-45d7-967b-d7be35fabd16.html">“The Potentially Large Effects of Artificial Intelligence on Economic Growth,”</a> Goldman Sachs Global Investment Research, 26 March 2023. Occupation exposure from Exhibit 5. The 7 / 63 / 30 split is the baseline stated in the text accompanying Exhibit 8. The 15–35 percent range is Exhibit 7. The discussion of Acemoglu and Restrepo on displacement and new tasks is Exhibit 11.</li>
+        <li>Jan Hatzius, Joseph Briggs, Devesh Kodnani, and Giovanni Pierdomenico, <a href="https://www.gspublishing.com/content/research/en/reports/2023/03/27/d64e052b-0f6e-45d7-967b-d7be35fabd16.html">“The Potentially Large Effects of Artificial Intelligence on Economic Growth,”</a> Goldman Sachs Global Investment Research, 26 March 2023. Occupation exposure from Exhibit 5. The 7 / 63 / 30 split is the baseline stated in the text accompanying Exhibit 8. The 15–35 percent range is Exhibit 7. Exhibit 13 places the baseline effects over a 10-year period that starts around the time half of businesses have adopted generative AI, and assumes most displaced workers find new jobs in slightly less productive positions. The essay’s year-by-year chart spreads that 7 percent evenly and then, in the rust bars, continues the pace past year 10. Goldman does not. The discussion of Acemoglu and Restrepo on displacement and new tasks is Exhibit 11.</li>
         <li>Tyna Eloundou, Sam Manning, Pamela Mishkin, and Daniel Rock, <a href="https://openai.com/index/gpts-are-gpts/">“GPTs are GPTs,”</a> 2023, and <a href="https://www.science.org/doi/10.1126/science.adj0998">Science, 2024</a>.</li>
         <li>Mauro Cazzaniga and coauthors, <a href="https://www.imf.org/en/publications/staff-discussion-notes/issues/2024/01/14/gen-ai-artificial-intelligence-and-the-future-of-work-542379">“Gen-AI: Artificial Intelligence and the Future of Work,”</a> IMF Staff Discussion Note, 14 January 2024.</li>
         <li>McKinsey Global Institute, <a href="https://www.mckinsey.com/mgi/our-research/generative-ai-and-the-future-of-work-in-america">“Generative AI and the future of work in America,”</a> 26 July 2023. Midpoint automation of hours by 2030: 21.5 percent without generative AI, 29.5 percent with it, in a range from 3.7 to 55.3 percent.</li>
