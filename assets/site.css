@@ -499,6 +499,12 @@ figcaption strong {
   margin: 0.25rem 0 0.45rem;
 }
 
+.spec-num.say {
+  font-size: clamp(1.45rem, 2.6vw, 2rem);
+  line-height: 1.15;
+  font-style: italic;
+}
+
 .area-wrap { overflow-x: auto; }
 
 .area { width: 100%; min-width: 640px; height: auto; display: block; }
