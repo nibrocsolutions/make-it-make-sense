@@ -261,28 +261,78 @@ a { color: var(--wage); }
 }
 
 .care > h3,
+.spend > h3,
 .wave h3,
-.plumber-ex h2 {
+.ways > h2 {
   font-family: Fraunces, Georgia, serif;
   font-weight: 560;
   font-size: 1.45rem;
   margin: 0.75rem 0 0.45rem;
 }
 
-.care > p { margin: 0 0 0.7rem; }
+.ways > h2 {
+  font-size: clamp(1.7rem, 3vw, 2.2rem);
+  margin: 0 0 0.6rem;
+}
 
-.care .chain { margin-top: 0.35rem; }
+.care > p,
+.spend > p { margin: 0 0 0.7rem; }
+
+.care .chain,
+.spend .chain { margin-top: 0.35rem; }
 
 .care .chain .step { background: #fffaf0; }
 
-.wave {
-  margin: 1rem 0 0;
-  padding: 0.2rem 0.95rem 0.35rem;
-  background: var(--paper-2);
-  border-top: 6px solid var(--ink);
+.spend {
+  margin: 0.4rem 0 0.85rem;
+  padding: 0.15rem 0.95rem 0.35rem;
+  background: #e5f2f0;
+  border-top: 6px solid #1d4e57;
 }
 
-.wave p { margin: 0 0 0.7rem; }
+.spend .chain .step {
+  background: #f4fbf9;
+  border-left-color: #1d4e57;
+}
+
+.wave {
+  margin: 1.15rem 0 0;
+  padding: 1.05rem 1rem 0.35rem;
+  background: #1c1612;
+  color: #f6f0e4;
+  border-top: 6px solid #c4922a;
+}
+
+.wave h3 { color: #f3d48a; }
+
+.wave p { margin: 0 0 0.75rem; color: #f6f0e4; }
+
+.forecasts {
+  display: grid;
+  gap: 0.55rem;
+  margin: 0.2rem 0 0.85rem;
+}
+
+.forecast {
+  background: #2a221c;
+  border-left: 4px solid #e0b15a;
+  padding: 0.7rem 0.8rem 0.75rem;
+}
+
+.forecast .k {
+  display: block;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.2rem;
+  color: #f3d48a;
+}
+
+.forecast .v {
+  display: block;
+  margin-top: 0.2rem;
+  color: #efe6d4;
+}
+
+.ways { margin: 2.2rem 0 0; }
 
 .plumber-ex {
   max-width: 46rem;
@@ -761,6 +811,7 @@ input[type="range"] {
 @media (min-width: 860px) {
   .pair, .receipts, .issue-card { grid-template-columns: 1fr 1fr; }
   .specs, .yards { grid-template-columns: 1fr 1fr; }
+  .doors, .slices, .chain, .forecasts { grid-template-columns: 1fr 1fr; }
   .doors, .slices, .chain { grid-template-columns: 1fr 1fr 1fr; }
   .examples { grid-template-columns: 1fr 1fr; }
   .schematic, .receipt { min-height: 100%; }
