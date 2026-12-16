@@ -773,6 +773,15 @@ input[type="range"] {
 
 .door { border-top: 6px solid var(--ink); }
 .door h3 { color: var(--ink); }
+.ways .door h3 {
+  font-family: Fraunces, Georgia, serif;
+  font-weight: 560;
+  font-size: 1.35rem;
+  letter-spacing: -0.02em;
+  text-transform: none;
+  line-height: 1.2;
+  margin: 0 0 0.55rem;
+}
 .door.jobs { background: #e5f2f0; border-top-color: #1d4e57; }
 .door.own { background: #f8efd4; border-top-color: #c4922a; }
 .door.tax { background: #f8ebe6; border-top-color: #b8452f; }
